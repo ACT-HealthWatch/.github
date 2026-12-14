@@ -21,7 +21,7 @@
 | 고선우(개발자, FE) | 충남대학교 인공지능학과 | swko4512@gmail.com |
 | 고제성(개발자, FE) | 한양대학교 ERICA ICT융합학부 미디어테크놀로지전공 | js951171@naver.com |
 | 박정준(디자이너) | 건국대학교 글로컬캠퍼스 신문방송학과 | mabelinmescreen@gmail.com |
-| 정호일(개발자, BE) | 한양대학교 ERICA 컴퓨터학부 소프트웨어전공 | zerosec7@hanyang.ac.kr |
+| 정호일(개발자, BE) | 한양대학교 ERICA 컴퓨터학부 소프트웨어전공 | me@haoyi.dev |
 <br/>  
 
 ## 개발 환경  
